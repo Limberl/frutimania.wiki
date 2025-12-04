@@ -8,6 +8,7 @@ Clonar el repositorio:
 
 git clone https://github.com/usuario/frutimania.git
 
+
 Abrir el proyecto desde tu IDE
 
 b. ¿Cómo ejecutar pruebas manualmente?
@@ -35,5 +36,5 @@ Ejecutarlo con:
 java -jar Frutimania.jar
 
 
-En la nube (ej. Heroku):
+En la nube:
 El proyecto actualmente no está preparado para despliegue web, pero es adaptable si se migra la UI a un backend web (como Spring Boot).
